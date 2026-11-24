@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Dicas para economizar energia em casa e um teste rápido dos seus hábitos.">
+  <meta name="theme-color" content="#1c3a2c">
+  <title>Energia - Sustentabilidade para Todos</title>
+  <link rel="preload" href="fonts/atkinson-hyperlegible-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/bricolage-grotesque-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/estilo.css">
+</head>
+
+<body>
+
+  <a class="pular-conteudo" href="#conteudo">Pular para o conteúdo</a>
+
+  <!-- Cabeçalho -->
+  <header class="topo">
+    <div class="recipiente topo-interno">
+      <p class="marca">
+        <a href="index.html">
+          <svg viewBox="0 0 40 40" aria-hidden="true">
+            <path d="M5 35C5 16 17 5 35 5c0 18-11 30-30 30z" style="fill:var(--folha-viva)"/>
+            <path d="M6 34C13 26 21 18 30 10M13 27c0-4 1-8 3-11M19 21c3 0 7 0 10-2" fill="none" style="stroke:var(--musgo)" stroke-width="2.4" stroke-linecap="round"/>
+          </svg>
+          <span class="marca-nome">Sustentabilidade <small>para Todos</small></span>
+        </a>
+      </p>
+
+      <div class="acoes-topo">
+        <button class="botao-topo js-contraste" type="button" aria-pressed="false">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg>
+          <span class="texto-botao">Alto contraste</span>
+        </button>
+        <button class="botao-topo botao-menu" id="botaoMenu" type="button" aria-expanded="false" aria-controls="menuLateral">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+          <span class="texto-botao">Menu</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Menu lateral (abre pelo botão Menu) -->
+  <div class="fundo-menu" id="fundoMenu"></div>
+  <nav class="gaveta" id="menuLateral" aria-label="Menu principal">
+    <div class="gaveta-topo">
+      <h2>Menu</h2>
+      <button class="fechar-menu" id="fecharMenu" type="button" aria-label="Fechar menu">×</button>
+    </div>
+      <ul>
+        <li><a href="index.html"><span class="gaveta-icone" aria-hidden="true">🏠</span>Início</a></li>
+      </ul>
+      <div class="gaveta-grupo">
+        <h3>Conheça o projeto</h3>
+        <ul>
+          <li><a href="sobre.html"><span class="gaveta-icone" aria-hidden="true">🌱</span>Sobre nós</a></li>
+          <li><a href="noticias.html"><span class="gaveta-icone" aria-hidden="true">📰</span>Notícias</a></li>
+        </ul>
+      </div>
+      <div class="gaveta-grupo">
+        <h3>Aprenda no dia a dia</h3>
+        <ul>
+          <li><a href="dicas.html"><span class="gaveta-icone" aria-hidden="true">💡</span>Dicas</a></li>
+          <li><a href="plastico.html"><span class="gaveta-icone" aria-hidden="true">🧴</span>Plástico</a></li>
+          <li><a href="agua.html"><span class="gaveta-icone" aria-hidden="true">💧</span>Água</a></li>
+          <li><a href="energia.html" aria-current="page"><span class="gaveta-icone" aria-hidden="true">⚡</span>Energia</a></li>
+        </ul>
+      </div>
+      <div class="gaveta-grupo">
+        <h3>Participe</h3>
+        <ul>
+          <li><a href="parceiros.html"><span class="gaveta-icone" aria-hidden="true">🤝</span>Parceiros e doações</a></li>
+          <li><a href="contato.html"><span class="gaveta-icone" aria-hidden="true">✉️</span>Contato e voluntariado</a></li>
+        </ul>
+      </div>
+      <div class="gaveta-grupo">
+        <h3>Para todas as pessoas</h3>
+        <ul>
+          <li><a href="acessibilidade.html"><span class="gaveta-icone" aria-hidden="true">♿</span>Acessibilidade</a></li>
+        </ul>
+      </div>
+  </nav>
+
+  <main id="conteudo">
+    <section class="hero">
+      <div class="recipiente hero-grade">
+        <div class="hero-texto">
+        <nav class="migalha" aria-label="Você está em">
+          <ol>
+            <li><a href="index.html">Início</a></li>
+            <li aria-current="page">Energia</li>
+          </ol>
+        </nav>
+          <h1>Energia boa é energia bem usada</h1>
+          <p>Economizar energia ajuda o planeta e deixa a conta de luz mais leve. Dá para começar hoje, sem gastar nada.</p>
+        </div>
+        <div class="hero-visual tom-energia" aria-hidden="true">
+          <svg class="nervuras" viewBox="0 0 400 320" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round">
+              <path d="M30 300C50 120 190 25 380 15c-10 185-140 285-350 285z"/>
+              <path d="M32 298C130 210 250 115 370 25"/>
+              <path d="M110 230c-2-40 6-80 26-112M170 182c-4-48 6-92 30-128M235 130c-2-34 6-62 22-86"/>
+              <path d="M110 230c40 4 82-2 120-22M170 182c42 4 84-6 118-28M235 130c34 2 66-6 92-24"/>
+            </g>
+          </svg>
+          <span class="hero-emoji">⚡</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao secao-broto">
+      <div class="recipiente">
+        <div class="painel painel-estreito">
+          <h2>Quantos destes você já faz?</h2>
+          <p>Marque os hábitos que já fazem parte da sua rotina.</p>
+          <fieldset class="checklist">
+            <legend class="so-leitor">Meus hábitos de economia de energia</legend>
+            <label><input type="checkbox" class="habito"> Apago a luz quando saio do cômodo</label>
+            <label><input type="checkbox" class="habito"> Uso lâmpadas de LED</label>
+            <label><input type="checkbox" class="habito"> Tiro os aparelhos da tomada</label>
+            <label><input type="checkbox" class="habito"> Aproveito a luz natural durante o dia</label>
+            <label><input type="checkbox" class="habito"> Não deixo a geladeira aberta à toa</label>
+          </fieldset>
+          <p class="resultado" id="resultadoHabitos" aria-live="polite">Você marcou 0 de 5. Bora começar? 🌱</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao">
+      <div class="recipiente">
+        <div class="secao-cabecalho">
+          <h2>Pequenos hábitos, grande economia</h2>
+        </div>
+        <ul class="lista-dicas">
+        <li class="dica">
+          <div class="card-icone" aria-hidden="true">💡</div>
+          <div>
+            <h3>Lâmpada de LED</h3>
+            <p>Gasta bem menos que as antigas e dura muito mais.</p>
+          </div>
+        </li>
+        <li class="dica">
+          <div class="card-icone" aria-hidden="true">🌞</div>
+          <div>
+            <h3>Luz do dia</h3>
+            <p>Abra cortinas e janelas. De dia, quase sempre dá para deixar a lâmpada apagada.</p>
+          </div>
+        </li>
+        <li class="dica">
+          <div class="card-icone" aria-hidden="true">🔌</div>
+          <div>
+            <h3>Modo de espera também gasta</h3>
+            <p>Desligue da tomada o que não está usando.</p>
+          </div>
+        </li>
+        <li class="dica">
+          <div class="card-icone" aria-hidden="true">❄️</div>
+          <div>
+            <h3>Geladeira bem fechada</h3>
+            <p>Não deixe a porta aberta à toa e confira se a borracha veda bem.</p>
+          </div>
+        </li>
+        <li class="dica">
+          <div class="card-icone" aria-hidden="true">🚿</div>
+          <div>
+            <h3>Chuveiro no modo verão</h3>
+            <p>Nos dias quentes, a posição verão gasta bem menos.</p>
+          </div>
+        </li>
+        <li class="dica">
+          <div class="card-icone" aria-hidden="true">🏷️</div>
+          <div>
+            <h3>Olhe o selo Procel</h3>
+            <p>Na hora de comprar um eletrodoméstico, o selo Procel indica os modelos mais econômicos.</p>
+          </div>
+        </li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Rodapé -->
+  <footer class="rodape">
+    <div class="recipiente">
+      <div class="rodape-grade">
+        <div>
+          <p class="marca">
+            <a href="index.html">
+              <svg viewBox="0 0 40 40" aria-hidden="true">
+            <path d="M5 35C5 16 17 5 35 5c0 18-11 30-30 30z" style="fill:var(--folha-viva)"/>
+            <path d="M6 34C13 26 21 18 30 10M13 27c0-4 1-8 3-11M19 21c3 0 7 0 10-2" fill="none" style="stroke:var(--musgo)" stroke-width="2.4" stroke-linecap="round"/>
+          </svg>
+              <span class="marca-nome">Sustentabilidade <small>para Todos</small></span>
+            </a>
+          </p>
+          <p>Atitudes simples para cuidar do planeta e incluir todas as pessoas. Projeto acadêmico do curso de Análise e Desenvolvimento de Sistemas da UNICID.</p>
+        </div>
+        <nav aria-label="Páginas do site">
+          <h2>Conheça e aprenda</h2>
+          <ul>
+            <li><a href="index.html">Início</a></li>
+            <li><a href="sobre.html">Sobre nós</a></li>
+            <li><a href="noticias.html">Notícias</a></li>
+            <li><a href="dicas.html">Dicas</a></li>
+            <li><a href="plastico.html">Plástico</a></li>
+            <li><a href="agua.html">Água</a></li>
+            <li><a href="energia.html">Energia</a></li>
+          </ul>
+        </nav>
+        <nav aria-label="Mais páginas">
+          <h2>Participe</h2>
+          <ul>
+            <li><a href="parceiros.html">Parceiros e doações</a></li>
+            <li><a href="contato.html">Contato e voluntariado</a></li>
+            <li><a href="acessibilidade.html">Acessibilidade</a></li>
+          </ul>
+        </nav>
+      </div>
+      <p class="rodape-base">© 2026 Sustentabilidade para Todos. Pequena ação, grande impacto.</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+
+</body>
+</html>

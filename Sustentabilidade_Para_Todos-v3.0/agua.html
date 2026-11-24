@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Calcule quanta água você gasta no banho e veja jeitos simples de economizar.">
+  <meta name="theme-color" content="#1c3a2c">
+  <title>Água - Sustentabilidade para Todos</title>
+  <link rel="preload" href="fonts/atkinson-hyperlegible-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/bricolage-grotesque-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/estilo.css">
+</head>
+
+<body>
+
+  <a class="pular-conteudo" href="#conteudo">Pular para o conteúdo</a>
+
+  <!-- Cabeçalho -->
+  <header class="topo">
+    <div class="recipiente topo-interno">
+      <p class="marca">
+        <a href="index.html">
+          <svg viewBox="0 0 40 40" aria-hidden="true">
+            <path d="M5 35C5 16 17 5 35 5c0 18-11 30-30 30z" style="fill:var(--folha-viva)"/>
+            <path d="M6 34C13 26 21 18 30 10M13 27c0-4 1-8 3-11M19 21c3 0 7 0 10-2" fill="none" style="stroke:var(--musgo)" stroke-width="2.4" stroke-linecap="round"/>
+          </svg>
+          <span class="marca-nome">Sustentabilidade <small>para Todos</small></span>
+        </a>
+      </p>
+
+      <div class="acoes-topo">
+        <button class="botao-topo js-contraste" type="button" aria-pressed="false">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg>
+          <span class="texto-botao">Alto contraste</span>
+        </button>
+        <button class="botao-topo botao-menu" id="botaoMenu" type="button" aria-expanded="false" aria-controls="menuLateral">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+          <span class="texto-botao">Menu</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Menu lateral (abre pelo botão Menu) -->
+  <div class="fundo-menu" id="fundoMenu"></div>
+  <nav class="gaveta" id="menuLateral" aria-label="Menu principal">
+    <div class="gaveta-topo">
+      <h2>Menu</h2>
+      <button class="fechar-menu" id="fecharMenu" type="button" aria-label="Fechar menu">×</button>
+    </div>
+      <ul>
+        <li><a href="index.html"><span class="gaveta-icone" aria-hidden="true">🏠</span>Início</a></li>
+      </ul>
+      <div class="gaveta-grupo">
+        <h3>Conheça o projeto</h3>
+        <ul>
+          <li><a href="sobre.html"><span class="gaveta-icone" aria-hidden="true">🌱</span>Sobre nós</a></li>
+          <li><a href="noticias.html"><span class="gaveta-icone" aria-hidden="true">📰</span>Notícias</a></li>
+        </ul>
+      </div>
+      <div class="gaveta-grupo">
+        <h3>Aprenda no dia a dia</h3>
+        <ul>
+          <li><a href="dicas.html"><span class="gaveta-icone" aria-hidden="true">💡</span>Dicas</a></li>
+          <li><a href="plastico.html"><span class="gaveta-icone" aria-hidden="true">🧴</span>Plástico</a></li>
+          <li><a href="agua.html" aria-current="page"><span class="gaveta-icone" aria-hidden="true">💧</span>Água</a></li>
+          <li><a href="energia.html"><span class="gaveta-icone" aria-hidden="true">⚡</span>Energia</a></li>
+        </ul>
+      </div>
+      <div class="gaveta-grupo">
+        <h3>Participe</h3>
+        <ul>
+          <li><a href="parceiros.html"><span class="gaveta-icone" aria-hidden="true">🤝</span>Parceiros e doações</a></li>
+          <li><a href="contato.html"><span class="gaveta-icone" aria-hidden="true">✉️</span>Contato e voluntariado</a></li>
+        </ul>
+      </div>
+      <div class="gaveta-grupo">
+        <h3>Para todas as pessoas</h3>
+        <ul>
+          <li><a href="acessibilidade.html"><span class="gaveta-icone" aria-hidden="true">♿</span>Acessibilidade</a></li>
+        </ul>
+      </div>
+  </nav>
+
+  <main id="conteudo">
+    <section class="hero">
+      <div class="recipiente hero-grade">
+        <div class="hero-texto">
+        <nav class="migalha" aria-label="Você está em">
+          <ol>
+            <li><a href="index.html">Início</a></li>
+            <li aria-current="page">Água</li>
+          </ol>
+        </nav>
+          <h1>Cada gota conta</h1>
+          <p>A água parece infinita quando sai da torneira, mas não é. Cuidar dela é cuidar da nossa casa e do nosso bolso.</p>
+        </div>
+        <div class="hero-visual">
+          <img src="imagem/agua.jpg" alt="Torneira aberta com água limpa caindo">
+        </div>
+      </div>
+    </section>
+
+    <section class="secao secao-broto">
+      <div class="recipiente">
+        <div class="painel painel-estreito">
+          <h2>Quanto você gasta no banho?</h2>
+          <p>Digite quantos minutos dura o seu banho. A conta usa a média de 9 litros por minuto de um chuveiro elétrico.</p>
+          <div class="calculadora">
+            <div class="campo">
+              <label for="minutosBanho">Minutos de banho</label>
+              <input type="number" id="minutosBanho" class="campo-numero" min="1" max="60" value="15">
+            </div>
+            <button class="botao" id="botaoCalcular" type="button">Calcular</button>
+          </div>
+          <p class="resultado" id="resultadoBanho" aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao">
+      <div class="recipiente">
+        <div class="secao-cabecalho">
+          <h2>Jeitos simples de economizar</h2>
+          <p>Organizados pelos cômodos da casa.</p>
+        </div>
+        <ul class="lista-dicas">
+        <li class="dica">
+          <div class="card-icone" aria-hidden="true">🚿</div>
+          <div>
+            <h3>No banheiro: banho de 5 minutos</h3>
+            <p>Desligue o chuveiro enquanto se ensaboa.</p>
+          </div>
+        </li>
+        <li class="dica">
+          <div class="card-icone" aria-hidden="true">🪥</div>
+          <div>
+            <h3>No banheiro: torneira fechada</h3>
+            <p>Ao escovar os dentes, abra a torneira só para enxaguar.</p>
+          </div>
+        </li>
+        <li class="dica">
+          <div class="card-icone" aria-hidden="true">🍽️</div>
+          <div>
+            <h3>Na cozinha: louça de uma vez</h3>
+            <p>Ensaboe tudo com a torneira fechada e enxágue tudo junto.</p>
+          </div>
+        </li>
+        <li class="dica">
+          <div class="card-icone" aria-hidden="true">👕</div>
+          <div>
+            <h3>Na lavanderia: máquina cheia</h3>
+            <p>Junte bastante roupa antes de lavar e reaproveite a água do enxágue.</p>
+          </div>
+        </li>
+        <li class="dica">
+          <div class="card-icone" aria-hidden="true">🧹</div>
+          <div>
+            <h3>No quintal: vassoura, não mangueira</h3>
+            <p>Calçada se limpa com vassoura e balde.</p>
+          </div>
+        </li>
+        <li class="dica">
+          <div class="card-icone" aria-hidden="true">🔧</div>
+          <div>
+            <h3>Na casa toda: olho nos vazamentos</h3>
+            <p>Uma torneira pingando desperdiça muita água ao longo do mês.</p>
+          </div>
+        </li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Rodapé -->
+  <footer class="rodape">
+    <div class="recipiente">
+      <div class="rodape-grade">
+        <div>
+          <p class="marca">
+            <a href="index.html">
+              <svg viewBox="0 0 40 40" aria-hidden="true">
+            <path d="M5 35C5 16 17 5 35 5c0 18-11 30-30 30z" style="fill:var(--folha-viva)"/>
+            <path d="M6 34C13 26 21 18 30 10M13 27c0-4 1-8 3-11M19 21c3 0 7 0 10-2" fill="none" style="stroke:var(--musgo)" stroke-width="2.4" stroke-linecap="round"/>
+          </svg>
+              <span class="marca-nome">Sustentabilidade <small>para Todos</small></span>
+            </a>
+          </p>
+          <p>Atitudes simples para cuidar do planeta e incluir todas as pessoas. Projeto acadêmico do curso de Análise e Desenvolvimento de Sistemas da UNICID.</p>
+        </div>
+        <nav aria-label="Páginas do site">
+          <h2>Conheça e aprenda</h2>
+          <ul>
+            <li><a href="index.html">Início</a></li>
+            <li><a href="sobre.html">Sobre nós</a></li>
+            <li><a href="noticias.html">Notícias</a></li>
+            <li><a href="dicas.html">Dicas</a></li>
+            <li><a href="plastico.html">Plástico</a></li>
+            <li><a href="agua.html">Água</a></li>
+            <li><a href="energia.html">Energia</a></li>
+          </ul>
+        </nav>
+        <nav aria-label="Mais páginas">
+          <h2>Participe</h2>
+          <ul>
+            <li><a href="parceiros.html">Parceiros e doações</a></li>
+            <li><a href="contato.html">Contato e voluntariado</a></li>
+            <li><a href="acessibilidade.html">Acessibilidade</a></li>
+          </ul>
+        </nav>
+      </div>
+      <p class="rodape-base">© 2026 Sustentabilidade para Todos. Pequena ação, grande impacto.</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+
+</body>
+</html>

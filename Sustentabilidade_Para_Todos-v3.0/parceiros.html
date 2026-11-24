@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Quem apoia o projeto e como você pode ajudar com doações, materiais ou trabalho voluntário.">
+  <meta name="theme-color" content="#1c3a2c">
+  <title>Parceiros e doações - Sustentabilidade para Todos</title>
+  <link rel="preload" href="fonts/atkinson-hyperlegible-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/bricolage-grotesque-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/estilo.css">
+</head>
+
+<body>
+
+  <a class="pular-conteudo" href="#conteudo">Pular para o conteúdo</a>
+
+  <!-- Cabeçalho -->
+  <header class="topo">
+    <div class="recipiente topo-interno">
+      <p class="marca">
+        <a href="index.html">
+          <svg viewBox="0 0 40 40" aria-hidden="true">
+            <path d="M5 35C5 16 17 5 35 5c0 18-11 30-30 30z" style="fill:var(--folha-viva)"/>
+            <path d="M6 34C13 26 21 18 30 10M13 27c0-4 1-8 3-11M19 21c3 0 7 0 10-2" fill="none" style="stroke:var(--musgo)" stroke-width="2.4" stroke-linecap="round"/>
+          </svg>
+          <span class="marca-nome">Sustentabilidade <small>para Todos</small></span>
+        </a>
+      </p>
+
+      <div class="acoes-topo">
+        <button class="botao-topo js-contraste" type="button" aria-pressed="false">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg>
+          <span class="texto-botao">Alto contraste</span>
+        </button>
+        <button class="botao-topo botao-menu" id="botaoMenu" type="button" aria-expanded="false" aria-controls="menuLateral">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+          <span class="texto-botao">Menu</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Menu lateral (abre pelo botão Menu) -->
+  <div class="fundo-menu" id="fundoMenu"></div>
+  <nav class="gaveta" id="menuLateral" aria-label="Menu principal">
+    <div class="gaveta-topo">
+      <h2>Menu</h2>
+      <button class="fechar-menu" id="fecharMenu" type="button" aria-label="Fechar menu">×</button>
+    </div>
+      <ul>
+        <li><a href="index.html"><span class="gaveta-icone" aria-hidden="true">🏠</span>Início</a></li>
+      </ul>
+      <div class="gaveta-grupo">
+        <h3>Conheça o projeto</h3>
+        <ul>
+          <li><a href="sobre.html"><span class="gaveta-icone" aria-hidden="true">🌱</span>Sobre nós</a></li>
+          <li><a href="noticias.html"><span class="gaveta-icone" aria-hidden="true">📰</span>Notícias</a></li>
+        </ul>
+      </div>
+      <div class="gaveta-grupo">
+        <h3>Aprenda no dia a dia</h3>
+        <ul>
+          <li><a href="dicas.html"><span class="gaveta-icone" aria-hidden="true">💡</span>Dicas</a></li>
+          <li><a href="plastico.html"><span class="gaveta-icone" aria-hidden="true">🧴</span>Plástico</a></li>
+          <li><a href="agua.html"><span class="gaveta-icone" aria-hidden="true">💧</span>Água</a></li>
+          <li><a href="energia.html"><span class="gaveta-icone" aria-hidden="true">⚡</span>Energia</a></li>
+        </ul>
+      </div>
+      <div class="gaveta-grupo">
+        <h3>Participe</h3>
+        <ul>
+          <li><a href="parceiros.html" aria-current="page"><span class="gaveta-icone" aria-hidden="true">🤝</span>Parceiros e doações</a></li>
+          <li><a href="contato.html"><span class="gaveta-icone" aria-hidden="true">✉️</span>Contato e voluntariado</a></li>
+        </ul>
+      </div>
+      <div class="gaveta-grupo">
+        <h3>Para todas as pessoas</h3>
+        <ul>
+          <li><a href="acessibilidade.html"><span class="gaveta-icone" aria-hidden="true">♿</span>Acessibilidade</a></li>
+        </ul>
+      </div>
+  </nav>
+
+  <main id="conteudo">
+    <section class="hero">
+      <div class="recipiente hero-grade">
+        <div class="hero-texto">
+        <nav class="migalha" aria-label="Você está em">
+          <ol>
+            <li><a href="index.html">Início</a></li>
+            <li aria-current="page">Parceiros e doações</li>
+          </ol>
+        </nav>
+          <h1>Ninguém muda o mundo sozinho</h1>
+          <p>O projeto anda porque tem muita gente boa caminhando junto. Conheça quem ajuda e veja como você também pode apoiar.</p>
+          <div class="grupo-botoes">
+            <a class="botao" href="#apoie">Quero apoiar</a>
+          </div>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          <svg class="nervuras" viewBox="0 0 400 320" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round">
+              <path d="M30 300C50 120 190 25 380 15c-10 185-140 285-350 285z"/>
+              <path d="M32 298C130 210 250 115 370 25"/>
+              <path d="M110 230c-2-40 6-80 26-112M170 182c-4-48 6-92 30-128M235 130c-2-34 6-62 22-86"/>
+              <path d="M110 230c40 4 82-2 120-22M170 182c42 4 84-6 118-28M235 130c34 2 66-6 92-24"/>
+            </g>
+          </svg>
+          <span class="hero-emoji">🤝</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao secao-broto">
+      <div class="recipiente">
+        <div class="secao-cabecalho">
+          <h2>Quem caminha com a gente</h2>
+        </div>
+        <div class="grade">
+        <article class="card">
+          <div class="card-icone" aria-hidden="true">♻️</div>
+          <span class="etiqueta">Meio ambiente</span>
+          <h3>Cooperativas de reciclagem</h3>
+          <p>Recebem, separam e dão novo destino ao material reciclável, gerando renda para muitas famílias.</p>
+        </article>
+        <article class="card">
+          <div class="card-icone" aria-hidden="true">🏫</div>
+          <span class="etiqueta">Educação</span>
+          <h3>Escolas do bairro</h3>
+          <p>Levamos atividades sobre sustentabilidade para a sala de aula. As crianças aprendem e ensinam em casa.</p>
+        </article>
+        <article class="card">
+          <div class="card-icone" aria-hidden="true">🛒</div>
+          <span class="etiqueta">Comunidade</span>
+          <h3>Comércio local</h3>
+          <p>Mercados e padarias que incentivam a sacola retornável e recebem pilhas e óleo usado.</p>
+        </article>
+        <article class="card">
+          <div class="card-icone" aria-hidden="true">🌳</div>
+          <span class="etiqueta">Natureza</span>
+          <h3>Grupos de plantio</h3>
+          <p>Gente que planta árvores em praças, calçadas e áreas que precisam de mais verde.</p>
+        </article>
+        <article class="card">
+          <div class="card-icone" aria-hidden="true">♿</div>
+          <span class="etiqueta">Inclusão</span>
+          <h3>Associações de pessoas com deficiência</h3>
+          <p>Testam o site e as ações e nos dizem o que precisa melhorar para incluir todo mundo.</p>
+        </article>
+        <article class="card">
+          <div class="card-icone" aria-hidden="true">🙋</div>
+          <span class="etiqueta">Pessoas</span>
+          <h3>Voluntários</h3>
+          <p>Pessoas comuns que doam um pouco do seu tempo. Sem elas, nada sairia do papel.</p>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao" id="apoie">
+      <div class="recipiente duas-colunas">
+        <div class="texto-lateral">
+          <h2>Apoie o projeto</h2>
+          <p>Escolha como quer ajudar e deixe seu contato. Respondemos por e-mail com os próximos passos.</p>
+          <p><strong>Este é um projeto acadêmico:</strong> nenhum pagamento é feito pelo site.</p>
+        </div>
+        <div class="painel">
+          <form id="formDoacao" class="formulario" novalidate>
+            <fieldset aria-describedby="erro-valor">
+              <legend>Como você quer apoiar?</legend>
+              <div class="opcoes-valor">
+                <label><input type="radio" name="valor" value="doação de R$ 10"> R$ 10</label>
+                <label><input type="radio" name="valor" value="doação de R$ 25"> R$ 25</label>
+                <label><input type="radio" name="valor" value="doação de R$ 50"> R$ 50</label>
+                <label><input type="radio" name="valor" value="doação de materiais recicláveis"> ♻️ Doar materiais</label>
+                <label><input type="radio" name="valor" value="trabalho voluntário"> 🙋 Ser voluntário</label>
+              </div>
+              <span class="mensagem-erro" id="erro-valor"></span>
+            </fieldset>
+
+            <div class="campo">
+              <label for="nomeDoador">Nome</label>
+              <input type="text" id="nomeDoador" name="nomeDoador" autocomplete="name" aria-describedby="erro-nomeDoador">
+              <span class="mensagem-erro" id="erro-nomeDoador"></span>
+            </div>
+
+            <div class="campo">
+              <label for="emailDoador">E-mail</label>
+              <input type="email" id="emailDoador" name="emailDoador" autocomplete="email" placeholder="seuemail@exemplo.com" aria-describedby="erro-emailDoador">
+              <span class="mensagem-erro" id="erro-emailDoador"></span>
+            </div>
+
+            <div>
+              <button class="botao" type="submit">Enviar meu apoio</button>
+            </div>
+          </form>
+          <p class="mensagem-sucesso" id="sucessoDoacao" role="status"></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao secao-broto">
+      <div class="recipiente">
+        <div class="secao-cabecalho">
+          <h2>Perguntas frequentes</h2>
+        </div>
+        <div class="perguntas">
+          <details>
+            <summary>Posso doar materiais em vez de dinheiro?</summary>
+            <p>Pode, sim. Garrafas, latas, papelão e outros recicláveis limpos ajudam as cooperativas parceiras.</p>
+          </details>
+          <details>
+            <summary>Preciso ter experiência para ser voluntário?</summary>
+            <p>Não. As ações são simples, como mutirões de coleta e plantio, e sempre tem alguém para explicar.</p>
+          </details>
+          <details>
+            <summary>Minha empresa ou escola pode ser parceira?</summary>
+            <p>Claro. Mande uma mensagem pela página de contato escolhendo o assunto "Quero ser parceiro".</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Rodapé -->
+  <footer class="rodape">
+    <div class="recipiente">
+      <div class="rodape-grade">
+        <div>
+          <p class="marca">
+            <a href="index.html">
+              <svg viewBox="0 0 40 40" aria-hidden="true">
+            <path d="M5 35C5 16 17 5 35 5c0 18-11 30-30 30z" style="fill:var(--folha-viva)"/>
+            <path d="M6 34C13 26 21 18 30 10M13 27c0-4 1-8 3-11M19 21c3 0 7 0 10-2" fill="none" style="stroke:var(--musgo)" stroke-width="2.4" stroke-linecap="round"/>
+          </svg>
+              <span class="marca-nome">Sustentabilidade <small>para Todos</small></span>
+            </a>
+          </p>
+          <p>Atitudes simples para cuidar do planeta e incluir todas as pessoas. Projeto acadêmico do curso de Análise e Desenvolvimento de Sistemas da UNICID.</p>
+        </div>
+        <nav aria-label="Páginas do site">
+          <h2>Conheça e aprenda</h2>
+          <ul>
+            <li><a href="index.html">Início</a></li>
+            <li><a href="sobre.html">Sobre nós</a></li>
+            <li><a href="noticias.html">Notícias</a></li>
+            <li><a href="dicas.html">Dicas</a></li>
+            <li><a href="plastico.html">Plástico</a></li>
+            <li><a href="agua.html">Água</a></li>
+            <li><a href="energia.html">Energia</a></li>
+          </ul>
+        </nav>
+        <nav aria-label="Mais páginas">
+          <h2>Participe</h2>
+          <ul>
+            <li><a href="parceiros.html">Parceiros e doações</a></li>
+            <li><a href="contato.html">Contato e voluntariado</a></li>
+            <li><a href="acessibilidade.html">Acessibilidade</a></li>
+          </ul>
+        </nav>
+      </div>
+      <p class="rodape-base">© 2026 Sustentabilidade para Todos. Pequena ação, grande impacto.</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+
+</body>
+</html>

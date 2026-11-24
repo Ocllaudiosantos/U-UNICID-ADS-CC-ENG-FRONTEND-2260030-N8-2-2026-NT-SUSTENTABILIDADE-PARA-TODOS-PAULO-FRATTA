@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Quem somos, nossa história, missão, equipe e os Objetivos de Desenvolvimento Sustentável do projeto.">
+  <meta name="theme-color" content="#1c3a2c">
+  <title>Sobre nós - Sustentabilidade para Todos</title>
+  <link rel="preload" href="fonts/atkinson-hyperlegible-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/bricolage-grotesque-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/estilo.css">
+</head>
+
+<body>
+
+  <a class="pular-conteudo" href="#conteudo">Pular para o conteúdo</a>
+
+  <!-- Cabeçalho -->
+  <header class="topo">
+    <div class="recipiente topo-interno">
+      <p class="marca">
+        <a href="index.html">
+          <svg viewBox="0 0 40 40" aria-hidden="true">
+            <path d="M5 35C5 16 17 5 35 5c0 18-11 30-30 30z" style="fill:var(--folha-viva)"/>
+            <path d="M6 34C13 26 21 18 30 10M13 27c0-4 1-8 3-11M19 21c3 0 7 0 10-2" fill="none" style="stroke:var(--musgo)" stroke-width="2.4" stroke-linecap="round"/>
+          </svg>
+          <span class="marca-nome">Sustentabilidade <small>para Todos</small></span>
+        </a>
+      </p>
+
+      <div class="acoes-topo">
+        <button class="botao-topo js-contraste" type="button" aria-pressed="false">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg>
+          <span class="texto-botao">Alto contraste</span>
+        </button>
+        <button class="botao-topo botao-menu" id="botaoMenu" type="button" aria-expanded="false" aria-controls="menuLateral">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+          <span class="texto-botao">Menu</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Menu lateral (abre pelo botão Menu) -->
+  <div class="fundo-menu" id="fundoMenu"></div>
+  <nav class="gaveta" id="menuLateral" aria-label="Menu principal">
+    <div class="gaveta-topo">
+      <h2>Menu</h2>
+      <button class="fechar-menu" id="fecharMenu" type="button" aria-label="Fechar menu">×</button>
+    </div>
+      <ul>
+        <li><a href="index.html"><span class="gaveta-icone" aria-hidden="true">🏠</span>Início</a></li>
+      </ul>
+      <div class="gaveta-grupo">
+        <h3>Conheça o projeto</h3>
+        <ul>
+          <li><a href="sobre.html" aria-current="page"><span class="gaveta-icone" aria-hidden="true">🌱</span>Sobre nós</a></li>
+          <li><a href="noticias.html"><span class="gaveta-icone" aria-hidden="true">📰</span>Notícias</a></li>
+        </ul>
+      </div>
+      <div class="gaveta-grupo">
+        <h3>Aprenda no dia a dia</h3>
+        <ul>
+          <li><a href="dicas.html"><span class="gaveta-icone" aria-hidden="true">💡</span>Dicas</a></li>
+          <li><a href="plastico.html"><span class="gaveta-icone" aria-hidden="true">🧴</span>Plástico</a></li>
+          <li><a href="agua.html"><span class="gaveta-icone" aria-hidden="true">💧</span>Água</a></li>
+          <li><a href="energia.html"><span class="gaveta-icone" aria-hidden="true">⚡</span>Energia</a></li>
+        </ul>
+      </div>
+      <div class="gaveta-grupo">
+        <h3>Participe</h3>
+        <ul>
+          <li><a href="parceiros.html"><span class="gaveta-icone" aria-hidden="true">🤝</span>Parceiros e doações</a></li>
+          <li><a href="contato.html"><span class="gaveta-icone" aria-hidden="true">✉️</span>Contato e voluntariado</a></li>
+        </ul>
+      </div>
+      <div class="gaveta-grupo">
+        <h3>Para todas as pessoas</h3>
+        <ul>
+          <li><a href="acessibilidade.html"><span class="gaveta-icone" aria-hidden="true">♿</span>Acessibilidade</a></li>
+        </ul>
+      </div>
+  </nav>
+
+  <main id="conteudo">
+    <section class="hero">
+      <div class="recipiente hero-grade">
+        <div class="hero-texto">
+        <nav class="migalha" aria-label="Você está em">
+          <ol>
+            <li><a href="index.html">Início</a></li>
+            <li aria-current="page">Sobre nós</li>
+          </ol>
+        </nav>
+          <h1>Cuidar do planeta é coisa de todo mundo</h1>
+          <p>Muita gente quer ajudar o meio ambiente, mas não sabe por onde começar. Nós juntamos informação clara, atitudes simples e um site acessível para mostrar que dá, sim.</p>
+        </div>
+        <div class="hero-visual">
+          <img src="imagem/sustentabilidade.jpg" alt="Mão regando uma pequena muda de planta na terra">
+        </div>
+      </div>
+    </section>
+
+    <section class="secao secao-broto">
+      <div class="recipiente">
+        <div class="secao-cabecalho">
+          <h2>No que acreditamos</h2>
+        </div>
+        <div class="grade">
+        <article class="card">
+          <div class="card-icone" aria-hidden="true">🎯</div>
+          <h3>Missão</h3>
+          <p>Levar informação simples sobre sustentabilidade e acessibilidade, incentivando atitudes do dia a dia que ajudam o planeta e as pessoas.</p>
+        </article>
+        <article class="card">
+          <div class="card-icone" aria-hidden="true">🌍</div>
+          <h3>Visão</h3>
+          <p>Uma comunidade em que cuidar do meio ambiente e incluir todas as pessoas seja algo natural, não exceção.</p>
+        </article>
+        <article class="card">
+          <div class="card-icone" aria-hidden="true">🤝</div>
+          <h3>Valores</h3>
+          <p>Respeito à natureza, inclusão, empatia, colaboração e a certeza de que cada pessoa pode fazer a sua parte.</p>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao">
+      <div class="recipiente duas-colunas">
+        <div class="texto-lateral">
+          <h2>Nossa história</h2>
+          <p>O projeto começou como trabalho da disciplina de Desenvolvimento Front-End e foi crescendo a cada entrega: primeiro as páginas, depois a publicação na internet e, por fim, as ferramentas interativas e os recursos de acessibilidade.</p>
+        </div>
+        <ol class="linha-tempo">
+          <li>
+            <time datetime="2026-10-06">6 de outubro de 2026</time>
+            <h3>O começo</h3>
+            <p>Criamos o repositório no GitHub e a primeira versão da página inicial.</p>
+          </li>
+          <li>
+            <time datetime="2026-10-23">23 de outubro de 2026</time>
+            <h3>Site no ar</h3>
+            <p>Publicamos o site no Railway, com endereço próprio e HTTPS.</p>
+          </li>
+          <li>
+            <time datetime="2026-11-06">6 de novembro de 2026</time>
+            <h3>Dez páginas</h3>
+            <p>Completamos as páginas de dicas, temas, parceiros e acessibilidade.</p>
+          </li>
+          <li>
+            <time datetime="2026-11-16">16 de novembro de 2026</time>
+            <h3>Versão final</h3>
+            <p>Formulários validados, alto contraste em todo o site e o assistente EcoBot.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="secao secao-broto">
+      <div class="recipiente">
+        <div class="secao-cabecalho">
+          <h2>Quem faz o projeto</h2>
+          <p>Somos estudantes de Análise e Desenvolvimento de Sistemas da UNICID.</p>
+        </div>
+        <ul class="equipe">
+          <li class="pessoa">
+            <div class="avatar" aria-hidden="true">CS</div>
+            <h3>Claudio Santos Costa</h3>
+            <p>Planejamento e deploy</p>
+          </li>
+          <li class="pessoa">
+            <div class="avatar" aria-hidden="true">LL</div>
+            <h3>Lucas Lopes da Silva</h3>
+            <p>Programação do site</p>
+          </li>
+          <li class="pessoa">
+            <div class="avatar" aria-hidden="true">KT</div>
+            <h3>Kevin Miney Tan Broetto</h3>
+            <p>Estrutura das páginas</p>
+          </li>
+          <li class="pessoa">
+            <div class="avatar" aria-hidden="true">OM</div>
+            <h3>Otávio Oliveira Marselhas</h3>
+            <p>Documentação</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="secao">
+      <div class="recipiente">
+        <div class="secao-cabecalho">
+          <h2>Objetivos da ONU que guiam o projeto</h2>
+          <p>Nosso trabalho se conecta a cinco Objetivos de Desenvolvimento Sustentável da Agenda 2030.</p>
+        </div>
+        <ul class="ods">
+          <li class="ods-6"><strong>6</strong><span>Água potável e saneamento</span></li>
+          <li class="ods-7"><strong>7</strong><span>Energia limpa e acessível</span></li>
+          <li class="ods-10"><strong>10</strong><span>Redução das desigualdades</span></li>
+          <li class="ods-11"><strong>11</strong><span>Cidades e comunidades sustentáveis</span></li>
+          <li class="ods-12"><strong>12</strong><span>Consumo e produção responsáveis</span></li>
+        </ul>
+      </div>
+    </section>
+    <section class="secao">
+      <div class="recipiente">
+        <div class="convite">
+          <div>
+            <h2>Quer fazer parte?</h2>
+            <p>Seja voluntário, sugira uma ideia ou apoie o projeto.</p>
+          </div>
+          <div class="grupo-botoes">
+            <a class="botao" href="contato.html">Falar com a gente</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Rodapé -->
+  <footer class="rodape">
+    <div class="recipiente">
+      <div class="rodape-grade">
+        <div>
+          <p class="marca">
+            <a href="index.html">
+              <svg viewBox="0 0 40 40" aria-hidden="true">
+            <path d="M5 35C5 16 17 5 35 5c0 18-11 30-30 30z" style="fill:var(--folha-viva)"/>
+            <path d="M6 34C13 26 21 18 30 10M13 27c0-4 1-8 3-11M19 21c3 0 7 0 10-2" fill="none" style="stroke:var(--musgo)" stroke-width="2.4" stroke-linecap="round"/>
+          </svg>
+              <span class="marca-nome">Sustentabilidade <small>para Todos</small></span>
+            </a>
+          </p>
+          <p>Atitudes simples para cuidar do planeta e incluir todas as pessoas. Projeto acadêmico do curso de Análise e Desenvolvimento de Sistemas da UNICID.</p>
+        </div>
+        <nav aria-label="Páginas do site">
+          <h2>Conheça e aprenda</h2>
+          <ul>
+            <li><a href="index.html">Início</a></li>
+            <li><a href="sobre.html">Sobre nós</a></li>
+            <li><a href="noticias.html">Notícias</a></li>
+            <li><a href="dicas.html">Dicas</a></li>
+            <li><a href="plastico.html">Plástico</a></li>
+            <li><a href="agua.html">Água</a></li>
+            <li><a href="energia.html">Energia</a></li>
+          </ul>
+        </nav>
+        <nav aria-label="Mais páginas">
+          <h2>Participe</h2>
+          <ul>
+            <li><a href="parceiros.html">Parceiros e doações</a></li>
+            <li><a href="contato.html">Contato e voluntariado</a></li>
+            <li><a href="acessibilidade.html">Acessibilidade</a></li>
+          </ul>
+        </nav>
+      </div>
+      <p class="rodape-base">© 2026 Sustentabilidade para Todos. Pequena ação, grande impacto.</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+
+</body>
+</html>
